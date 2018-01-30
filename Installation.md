@@ -42,12 +42,11 @@ $ pip3 install -r requirements.txt
 ### Register in Neptune (optional) <a name="neptune"></a>
 [Neptune](https://neptune.ml 'Machine Learning Lab') is our experiments monitoring system. It allows you to easily track the progress of your experiments and check intermediate results (check `Image channel` inside 😃).
 
-To work with Neptune:
 1. Go to https://neptune.ml/ and create your account.
 2. Go to Neptune Dashboard and create a project called `data_science_bowl` with key DSB.
-3. Any time you want to make sure you are logged in to Neptune, type:
+3. Log in to Neptune:
 ```bash
 $ neptune login
 ```
 
-At this point you are all set 😃
+At this point you are all set 😃. Go to [Experimentation guideline](https://github.com/neptune-ml/data-science-bowl-2018/wiki/Experimentation-guideline) to run your first experiment!
