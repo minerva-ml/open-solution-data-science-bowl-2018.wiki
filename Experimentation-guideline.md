@@ -1,7 +1,7 @@
 # Prerequisites
 You set-up open solution correctly. Check [Installation page](https://github.com/neptune-ml/data-science-bowl-2018/wiki/Installation) for more info.
 
-# Simple, initial configuration:
+# First configuration:
 In the `neptune_config.yaml` (L30) you can see this:
 ```python
   # Local Environment
