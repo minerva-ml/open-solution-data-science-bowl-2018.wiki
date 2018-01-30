@@ -45,7 +45,7 @@ $ pip3 install -r requirements.txt
 
 To work with Neptune:
 1. Go to https://neptune.ml/ and create your account.
-2. Go to Neptune Dashboard and create a project called `data_science_bowl` minerva with key DSB.
+2. Go to Neptune Dashboard and create a project called `data_science_bowl` with key DSB.
 3. Any time you want to make sure you are logged in to Neptune, type:
 ```bash
 $ neptune login
