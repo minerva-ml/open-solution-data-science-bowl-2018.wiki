@@ -30,10 +30,10 @@ Note that you must have writing permission in your working directory.
 $ source dsb_open_solution/bin/activate
 ```
 
-### Install [PyTorch](http://pytorch.org)
+### Install [PyTorch](http://pytorch.org) <a name="requirements"></a>
 DSB open solution uses [PyTorch](http://pytorch.org), which comes with GPU acceleration or without it. Note that it is **highly recommended to train your solution on GPU**. You can install PyTorch, by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and appropriate CUDA version (or no CUDA if you want to work on CPUs).
 
-### Install open solution requirements <a name="requirements"></a>
+### Install open solution requirements
 While your environment is activated (check [Setup virtualenv](#virtualenv) section), install remaining requirements:
 ```bash
 $ cd path/to/open_solution/code
