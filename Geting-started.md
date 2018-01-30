@@ -1,17 +1,54 @@
-installation
+# Installation
+This page covers installation steps that is:
+1. git clone the code
+2. create Python virtualenv
+3. install requirements
+4. register and login to [Neptune](https://neptune.ml 'Machine Learning Lab')
 
-Initial configuration:
-`In the neptune_config.yaml` (L30) you can see this:
-```python
-  # Local Environment
-  data_dir: /path/to/dsb_data
-  meta_dir: /path/to/metadata
-  masks_overlayed_dir: /path/to/masks_overlayed
-  experiment_dir: /path/to/experiment/working/dir
+### Prerequisites
+1. Python 3.5
+2. Ubuntu OS (open solution is developed and tested on Ubuntu 16.04 machines only)
+
+### Get the code
+Clone or download [DSB open solution](https://github.com/neptune-ml/data-science-bowl-2018) code. Type:
+```bash
+$ cd your/working/directory
+$ git clone https://github.com/neptune-ml/data-science-bowl-2018
+```
+*Note that you must have writing permission in your working directory.*
+
+### Setup [virtualenv](https://virtualenv.pypa.io/en/stable/) <a name="virtualenv"></a>
+1. Create virtualenv:
+```bash
+$ cd your/working/directory
+$ virtualenv dsb_open_solution -p python3.5
+```
+Note that you must have writing permission in your working directory.
+
+2. Activate newly created environment:
+```bash
+$ source dsb_open_solution/bin/activate
 ```
 
-1. `data_dir` should contain data downloaded directly from Kaggle and unzipped.
-2. `meta_dir` should contain an output, computed using [this]() pipeline.
-3. `masks_overlayed_dir` should contain an output, computed using [this]() pipeline.
-4. `experiment_dir` your working directory, where pipeline will save results.
+### Install [PyTorch](http://pytorch.org)
+DSB open solution uses [PyTorch](http://pytorch.org), which comes with GPU acceleration or without it. Note that it is **highly recommended to train your solution on GPU**. You can install PyTorch, by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and appropriate CUDA version (or no CUDA if you want to work on CPUs).
 
+### Install open solution requirements
+While your environment is activated (check [Setup virtualenv](#virtualenv) section), install remaining requirements:
+```bash
+$ cd path/to/open_solution/code
+$ pip3 install -r requirements.txt
+```
+
+### Register in Neptune (optional)
+[Neptune](https://neptune.ml 'Machine Learning Lab') is our experiments monitoring system. It allows you to easily track the progress of your experiments and check intermediate results (check `Image channel` inside 😃).
+
+To work with Neptune:
+1. Go to https://neptune.ml/ and create your account.
+2. Go to Neptune Dashboard and create a project called `data_science_bowl` minerva with key DSB.
+3. Any time you want to make sure you are logged in to Neptune, type:
+```bash
+$ neptune login
+```
+
+At this point you are all set 😃
