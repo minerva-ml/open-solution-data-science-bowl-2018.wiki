@@ -1,15 +1,15 @@
 # Installation
 This page covers installation steps that is:
-1. git clone the code
-2. create Python virtualenv
-3. install requirements
-4. register and login to [Neptune](https://neptune.ml 'Machine Learning Lab')
+1. [git clone the code](#clone)
+2. Create [Python virtualenv](#virtualenv)
+3. [Install requirements](#requirements)
+4. Register and login to [Neptune](#neptune)
 
 ### Prerequisites
 1. Python 3.5
 2. Ubuntu OS (open solution is developed and tested on Ubuntu 16.04 machines only)
 
-### Get the code
+### Get the code <a name="clone"></a>
 Clone or download [DSB open solution](https://github.com/neptune-ml/data-science-bowl-2018) code. Type:
 ```bash
 $ cd your/working/directory
@@ -33,14 +33,14 @@ $ source dsb_open_solution/bin/activate
 ### Install [PyTorch](http://pytorch.org)
 DSB open solution uses [PyTorch](http://pytorch.org), which comes with GPU acceleration or without it. Note that it is **highly recommended to train your solution on GPU**. You can install PyTorch, by following [PyTorch Get Started](http://pytorch.org/). Make sure that you picked python 3.5 and appropriate CUDA version (or no CUDA if you want to work on CPUs).
 
-### Install open solution requirements
+### Install open solution requirements <a name="requirements"></a>
 While your environment is activated (check [Setup virtualenv](#virtualenv) section), install remaining requirements:
 ```bash
 $ cd path/to/open_solution/code
 $ pip3 install -r requirements.txt
 ```
 
-### Register in Neptune (optional)
+### Register in Neptune (optional) <a name="neptune"></a>
 [Neptune](https://neptune.ml 'Machine Learning Lab') is our experiments monitoring system. It allows you to easily track the progress of your experiments and check intermediate results (check `Image channel` inside 😃).
 
 To work with Neptune:
