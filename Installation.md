@@ -1,4 +1,3 @@
-# Installation
 This page covers installation steps that is:
 1. [git clone the code](#clone)
 2. Create [Python virtualenv](#virtualenv)
