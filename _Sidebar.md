@@ -1,7 +1,6 @@
-# Home
-- Home
+## [Home](Home)
 - [Installation](Installation)
-- [Experimentation Guideline](Experimentation Guideline)
+- [Experimentation Guideline](Experimentation-guideline)
 
-# Open Solutions
+## Open Solutions
 - Solution 1: [U-Net](UNet)
