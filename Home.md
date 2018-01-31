@@ -1,1 +1,3 @@
-Welcome to the data-science-bowl-2018 wiki!
+# Future directions.
+
+2018.01.31: In the second version of Open Solution we will implement: ...
