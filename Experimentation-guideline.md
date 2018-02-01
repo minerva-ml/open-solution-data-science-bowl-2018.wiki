@@ -32,6 +32,3 @@ Where:
 * ` -- ` -> after this special sign you can specify scheme of your pipeline
 * `train_evaluate_predict_pipeline` -> run everything
 * `--pipeline_name unet` -> here you put the name of pipeline you want to run.
-
-## Experiment as code
-We propose code-driven approach to experiments. By this, we mean that your experiment and its configuration is fully defined in the code that is version controlled. Thanks to this, you can associate each experiment with git commit. This gives you control over your experimentation work and enables you to re-run them easily. This feature may be very useful at the later stage of the competition.
