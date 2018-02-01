@@ -1,2 +1,2 @@
 # Solutions
-## First solution: [U-Net](#UNet)
+## First solution: [U-Net](UNet)
