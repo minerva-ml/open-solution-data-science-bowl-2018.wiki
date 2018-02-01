@@ -7,7 +7,7 @@ It is end-to-end solution, which means that it takes raw input data and returns 
 **Pipeline steps**:
 1. metadata preprocessing (for training purposes)
 2. preparing data-loader (PyTorch)
-3. *unet_network* -> define and train U-Net (see: parameters 
+3. *unet_network* -> define and train U-Net. Network can be parametrized in the: `neptune.yaml:L43`
 4. mask resize -> resize model's predictions to original size
 5. thresholder -> binarize masks
 
