@@ -5,7 +5,7 @@
 # Run first experiment
 Run this command to execute first experiment that trains, evaluates and test U-Net, them generate submit, that can be directly submitted to Kaggle.
 ```bash
-neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune_config.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
+neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
 
 Where:
@@ -36,7 +36,7 @@ As an open solution user you can run experiments in two ways:
 1. `neptune run` command to compute on your local infrastructure and use Neptune for real time experiments monitoring.
 2. `neptune send` command to compute in the cloud. Here you do not have to worry about your local setup, since your experiments will be computed on Google Cloud Platform. As a new Neptune user you receive $100 for GPU.
 
-Let's take a first look at the configuration file `neptune_config.yaml` (L23):
+Let's take a first look at the configuration file `neptune.yaml` (L23):
 ```python
 parameters:
   # Cloud Environment
@@ -67,7 +67,7 @@ Each experiment is expressed as `pipeline`, which is central idea behind open so
 
 Pipelines are defined in the `pipelines.py` file and each has its own name. Once you have your pipeline ready you can execute it using `experiment_manager.py` file. This file collects utilities that make working with pipelines easy. In order to run `unet` you execute command like this:
 ```bash
-(cloud) neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune_config.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
+(cloud) neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
 (local) neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
 Each pipeline accepts parameters. They are encoded as Python dict and are stored in the: `pipeline_config.py`.
