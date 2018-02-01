@@ -1,3 +1,2 @@
-# Future directions.
-
-2018.01.31: In the second version of Open Solution we will implement: ...
+# Solutions
+## First solution: [U-Net](#UNet)
