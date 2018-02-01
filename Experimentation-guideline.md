@@ -1,9 +1,11 @@
 # Prerequisites
-* Setup is done. Check [Installation page](https://github.com/neptune-ml/data-science-bowl-2018/wiki/Installation) for detailed instructions.
+* Setup is done. Check [Installation](https://github.com/neptune-ml/data-science-bowl-2018/wiki/Installation) for detailed instructions.
 
 
 # Run first experiment
-Run this command to execute first experiment that trains, evaluates and test U-Net, them generate submit, that can be directly submitted to Kaggle.
+Run this command to execute first experiment that trains, evaluates and test U-Net, then generate submit, that can be directly submitted to Kaggle.
+
+### run in the Neptune cloud
 ```bash
 neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
@@ -18,6 +20,7 @@ Where:
 * `train_evaluate_predict_pipeline` -> run everything
 * `--pipeline_name unet` -> here you put the name of pipeline you want to run.
 
+### run locally
 Alternatively, you can run experiment locally (make sure that directories are defined correctly -- see below):
 
 ```bash
@@ -39,17 +42,17 @@ As an open solution user you can run experiments in two ways:
 Let's take a first look at the configuration file `neptune.yaml` (L23):
 ```python
 parameters:
-  # Cloud Environment
-  #data_dir:            /public/dsb_2018_data/
-  #meta_dir:            /public/dsb_2018_data/
-  #masks_overlayed_dir: /public/dsb_2018_data/masks_overlayed/
-  #experiment_dir:      /output/dsb/experiments/
+# Cloud Environment
+  data_dir:            /public/dsb_2018_data/
+  meta_dir:            /public/dsb_2018_data/
+  masks_overlayed_dir: /public/dsb_2018_data/masks_overlayed/
+  experiment_dir:      /output/dsb/experiments/
 
-  # Local Environment
-  data_dir: /mnt/ml-team/dsb_2018/data
-  meta_dir: /mnt/ml-team/dsb_2018/files
-  masks_overlayed_dir: /mnt/ml-team/dsb_2018/files/masks_overlayed
-  experiment_dir: /mnt/ml-team/dsb_2018/kamil/dsb
+# Local Environment
+  # data_dir: /path/to/data
+  # meta_dir: /path/to/data
+  # masks_overlayed_dir: /path/to/data/masks_overlayed
+  # experiment_dir: /path/to/work/dir
 ```
 
 There two environments: cloud and local. Fields are the same:
