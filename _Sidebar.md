@@ -3,6 +3,7 @@
 - [Experimentation Guideline](Experimentation-guideline)
     - [Initial configuration](Initial-configuration)
     - [Deeper dive into the code](Deeper-dive-into-the-code)
+- [Experiment as code](Experiment-as-code)
 
 ## Open Solutions
 - Solution 1: [U-Net](UNet)
