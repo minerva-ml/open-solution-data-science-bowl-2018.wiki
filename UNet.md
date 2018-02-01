@@ -12,3 +12,10 @@ It is end-to-end solution, which means that it takes raw input data and returns 
 5. thresholder -> binarize masks
 
 **prepare Kaggle submit** based on pipeline output.
+
+## Run default experiment
+Run command:
+```bash
+neptune login
+neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
+```
