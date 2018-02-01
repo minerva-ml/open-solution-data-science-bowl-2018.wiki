@@ -5,7 +5,7 @@
 # Run first experiment
 Run this command to execute first experiment that trains, evaluates and test U-Net, them generate submit, that can be directly submitted to Kaggle.
 ```bash
-neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune_config.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet_pipeline
+neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune_config.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
 
 Where:
@@ -16,19 +16,19 @@ Where:
 * `--environment pytorch-0.2.0-gpu-py3` -> initial environment with PyTorch with GPU support and standard data science packages. Remaining packages are defined in the requirements.txt file. Neptune installs them automatically.
 * ` -- ` -> after this special sign you can specify scheme of your pipeline
 * `train_evaluate_predict_pipeline` -> run everything
-* `--pipeline_name unet_pipeline` -> here you put the name of pipeline you want to run.
+* `--pipeline_name unet` -> here you put the name of pipeline you want to run.
 
 Alternatively, you can run experiment locally (make sure that directories are defined correctly -- see below):
 
 ```bash
-neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet_pipeline
+neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
 Where:
 * `neptune run` -> ou run your experiment on your local infrastructure and observe experiment progress online.
 * `experiment_manager.py` -> starting point of the experiment, neptune starts execution here
 * ` -- ` -> after this special sign you can specify scheme of your pipeline
 * `train_evaluate_predict_pipeline` -> run everything
-* `--pipeline_name unet_pipeline` -> here you put the name of pipeline you want to run.
+* `--pipeline_name unet` -> here you put the name of pipeline you want to run.
 
 
 # Initial configuration:
@@ -65,14 +65,14 @@ In case you want to run experiments locally, make sure you set local environment
 ## core concepts: pipeline and step
 Each experiment is expressed as `pipeline`, which is central idea behind open solution. Pipeline consists of `steps` - single pieces of computations, such as model training or postprocessing or ensembling. Each user can defince his/her own steps. Pipeline - when defined - is executed from start to finish, step by step, fully automatically.
 
-Pipelines are defined in the `pipelines.py` file and each has its own name. Once you have your pipeline ready you can execute it using `experiment_manager.py` file. This file collects utilities that make working with pipelines easy. In order to run `unet_pipeline` you execute command like this:
+Pipelines are defined in the `pipelines.py` file and each has its own name. Once you have your pipeline ready you can execute it using `experiment_manager.py` file. This file collects utilities that make working with pipelines easy. In order to run `unet` you execute command like this:
 ```bash
-(cloud) neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune_config.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet_pipeline
-(local) neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet_pipeline
+(cloud) neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune_config.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
+(local) neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
 Each pipeline accepts parameters. They are encoded as Python dict and are stored in the: `pipeline_config.py`.
 
-As you can see in the `pipeline.py` the same pipeline name - for example `unet_pipeline` - is associated with three entities, that is: unet_pipeline for training, validation and testing. Thanks to this you can manipulate each stage of the experiment independently. Moreover, you can run them separately: `neptune run experiment_manager.py -- train_pipeline --pipeline_name unet_pipeline` or all at once: `neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet_pipeline`.
+As you can see in the `pipeline.py` the same pipeline name - for example `unet` - is associated with three entities, that is: unet_pipeline for training, validation and testing. Thanks to this you can manipulate each stage of the experiment independently. Moreover, you can run them separately: `neptune run experiment_manager.py -- train_pipeline --pipeline_name unet_pipeline` or all at once: `neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet_pipeline`.
 
 `experiment_manager.py` offers you multiple schemes for running experiments, such as training only or traininig, validation, prediction and Kaggle submit generation. Depending on your needs you may want to try various schemes. `experiment_manager.py` offer following schemes:
 * `train_pipeline`
