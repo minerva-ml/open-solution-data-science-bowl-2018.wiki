@@ -21,7 +21,7 @@ Where:
 * `--pipeline_name unet` -> here you put the name of pipeline you want to run.
 
 ### run locally
-Alternatively, you can run experiment locally (make sure that directories are defined correctly -- see below):
+Alternatively, you can run experiment locally (make sure that directories are defined correctly: see below):
 
 ```bash
 neptune run main.py -- train_evaluate_predict_pipeline --pipeline_name unet
