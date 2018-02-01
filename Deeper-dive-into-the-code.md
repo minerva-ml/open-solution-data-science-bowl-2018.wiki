@@ -1,4 +1,4 @@
-## core concepts: pipeline and step
+## Core concepts: pipeline and step
 Each experiment is expressed as `pipeline`, which is central idea behind open solution. Pipeline consists of `steps` - single pieces of computations, such as model training or postprocessing or ensembling. Each user can defince his/her own steps. Pipeline - when defined - is executed from start to finish, step by step, fully automatically.
 
 Pipelines are defined in the `pipelines.py` file and each has its own name. Once you have your pipeline ready you can execute it using `main.py` file. This file collects utilities that make working with pipelines easy. In order to run `unet` you execute command like this:
