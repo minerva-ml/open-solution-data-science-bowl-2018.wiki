@@ -1,4 +1,4 @@
-## [Home](Home)
+## Home
 - [Installation](Installation)
 - [Experimentation Guideline](Experimentation-guideline)
     - [Initial configuration](Initial-configuration)
