@@ -12,7 +12,7 @@ neptune send main.py --worker gcp-gpu-medium --config neptune.yaml --environment
 
 Where:
 * `neptune send` -> run in the Google Cloud
-* `experiment_manager.py` -> starting point of the experiment, neptune starts execution here
+* `main.py` -> starting point of the experiment, neptune starts execution here
 * `--worker gcp-gpu-medium` -> type of worker on the Google Cloud. Check [Compute Resources section](https://neptune.ml/pricing/) for more details.
 * `--config neptune_config.yaml` -> configuration file, that inform neptune what to do
 * `--environment pytorch-0.2.0-gpu-py3` -> initial environment with PyTorch with GPU support and standard data science packages. Remaining packages are defined in the requirements.txt file. Neptune installs them automatically.
