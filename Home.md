@@ -1,4 +1,4 @@
-## Home
+## Contents
 - [Installation](Installation)
 - [Experimentation Guideline](Experimentation-guideline)
     - [Initial configuration](Initial-configuration)
