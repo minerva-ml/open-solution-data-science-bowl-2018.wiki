@@ -7,7 +7,7 @@ Run this command to execute first experiment that trains, evaluates and test U-N
 
 ### run in the Neptune cloud
 ```bash
-neptune send experiment_manager.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
+neptune send main.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
 
 Where:
@@ -24,11 +24,11 @@ Where:
 Alternatively, you can run experiment locally (make sure that directories are defined correctly -- see below):
 
 ```bash
-neptune run experiment_manager.py -- train_evaluate_predict_pipeline --pipeline_name unet
+neptune run main.py -- train_evaluate_predict_pipeline --pipeline_name unet
 ```
 Where:
 * `neptune run` -> ou run your experiment on your local infrastructure and observe experiment progress online.
-* `experiment_manager.py` -> starting point of the experiment, neptune starts execution here
+* `main.py` -> starting point of the experiment, neptune starts execution here
 * ` -- ` -> after this special sign you can specify scheme of your pipeline
 * `train_evaluate_predict_pipeline` -> run everything
 * `--pipeline_name unet` -> here you put the name of pipeline you want to run.
