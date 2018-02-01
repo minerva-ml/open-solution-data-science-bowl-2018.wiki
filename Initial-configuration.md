@@ -20,8 +20,8 @@ parameters:
 
 There two environments: cloud and local. Fields are the same:
 1. `data_dir` contains data downloaded directly from Kaggle and unzipped.
-2. `meta_dir` contains our metadata. You can compute metadata, by running: `neptune run experiment_manager.py -- prepare_metadata`
-3. `masks_overlayed_dir` contains masks put together info single image. You can get this by running: `neptune run experiment_manager.py -- prepare_masks`
+2. `meta_dir` contains our metadata. You can compute metadata, by running: `neptune run main.py -- prepare_metadata`
+3. `masks_overlayed_dir` contains masks put together info single image. You can get this by running: `neptune run main.py -- prepare_masks`
 4. `experiment_dir` your working directory, where pipeline will save results.
 
 In case you want to run experiments locally, make sure you set local environment directories correctly.
