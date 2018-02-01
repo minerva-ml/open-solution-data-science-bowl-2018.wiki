@@ -1,1 +1,3 @@
-d
+- [Run first experiment](Run-first-experiment)
+- [Initial configuration](Initial-configuration)
+- [Deeper dive into the code](Deeper-dive-into-the-code)
