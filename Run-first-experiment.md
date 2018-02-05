@@ -1,7 +1,7 @@
 ## Prerequisites
 * Setup is done. Check [Installation](https://github.com/neptune-ml/data-science-bowl-2018/wiki/Installation) for detailed instructions.
 
-## Run in the Cloud using Neptune
+## Run in the cloud using Neptune
 Run this command to execute first experiment that trains, evaluates and test U-Net, then generate submit, that can be directly submitted to Kaggle.
 ```bash
 neptune send main.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet
