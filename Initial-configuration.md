@@ -24,4 +24,4 @@ There two environments: cloud and local. Fields are the same:
 3. `masks_overlayed_dir` contains masks put together info single image. You can get this by running: `neptune run main.py -- prepare_masks`
 4. `experiment_dir` your working directory, where pipeline will save results.
 
-In case you want to run experiments locally, make sure you set local environment directories correctly.
+In case you want to run experiments locally, make sure you set `Local Environment` directories correctly.
