@@ -1,5 +1,10 @@
 # Overview
-First solution uses [U-Net](https://arxiv.org/abs/1505.04597) as a model. The pipeline is defined in the `pipelines.py:L121` (training) and `pipelines.py:L180` (inference).
+Second solution uses [U-Net](https://arxiv.org/abs/1505.04597) as a base model for customizations. We have added to auxiliary outputs, that is nuceli's center and contours. Therefore multi-output U-Net learn three outputs.
+
+
+
+
+model. The pipeline is defined in the `pipelines.py:L121` (training) and `pipelines.py:L180` (inference).
 It is end-to-end solution, which means that it takes raw input data and returns Kaggle submit. First solution consist of following steps:
 
 **Preparations**: perform train-validation split
