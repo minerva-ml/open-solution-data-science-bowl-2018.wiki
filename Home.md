@@ -7,3 +7,4 @@
 
 ## Open Solutions
 - Solution 1: [U-Net](UNet)
+- Solution 2: [Multi-output U-Net](Multioutput-UNet)
