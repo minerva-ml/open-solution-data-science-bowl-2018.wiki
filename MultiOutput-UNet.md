@@ -6,7 +6,7 @@ Parameters that are set will give you approximately `0.371` on the leaderboard (
 # Run default experiment
 Run command:
 ```bash
-neptune login
-neptune send main.py --worker gcp-gpu-medium --config neptune.yaml --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet_multitask
+$ neptune login
+$ neptune send main.py --worker gcp-gpu-medium --environment pytorch-0.2.0-gpu-py3 -- train_evaluate_predict_pipeline --pipeline_name unet_multitask
 ```
-When training is completed, collect kaggle submit from: `/output/dsb/experiments/submission.csv`.
+When training is completed, collect Kaggle submit from: `/output/dsb/experiments/submission.csv`.
