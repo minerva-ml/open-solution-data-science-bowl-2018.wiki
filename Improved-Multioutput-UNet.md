@@ -5,7 +5,7 @@ Third solution is build on top of the previous one. We use Multi-output U-Net. N
 We add more image augmentations, especially color augmentations. You can check the code: [augmentations.py](https://github.com/neptune-ml/data-science-bowl-2018/blob/master/augmentation.py).
 
 ### Validation
-We have introduced better validation which can be parametrized in the [neptune.yaml:L40](https://github.com/neptune-ml/data-science-bowl-2018/blob/master/neptune.yaml#L40). Here, we use pretrained VGG as feature extractor. Check the code: [preparations.py:L94](https://github.com/neptune-ml/data-science-bowl-2018/blob/56da3c5028b1d7596d19d565dc269ef70e561ad7/preparation.py#L94)
+We have introduced better validation which can be parametrized in the [neptune.yaml:L40](https://github.com/neptune-ml/data-science-bowl-2018/blob/master/neptune.yaml#L40). Here, we use pretrained VGG as feature extractor. On these features, we run k-means clustering with `k=10`. Thanks to this we can manipulate the validation difficulty and validation split size (clusters does not have equal number of members). Check the code: [preparations.py:L94](https://github.com/neptune-ml/data-science-bowl-2018/blob/56da3c5028b1d7596d19d565dc269ef70e561ad7/preparation.py#L94)
 
 ### Final segmentation
 Finally, we do following segmentation that leads to final preds:
