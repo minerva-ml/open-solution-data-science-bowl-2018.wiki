@@ -2,7 +2,7 @@
 Fourth solution introduced three ideas to the computing pipeline: `weighted loss`, `morphological post-processing` and fourth U-Net output `contour_touching`.
 
 ### Weighted Loss
-Weighted loss is a concept, where we assign weight to each value of the loss function. Function operated on each output. Implementation is straightforward:
+Weighted loss is a concept, where we assign weight to each value of the loss function. Function operated on each output. Implementation is straightforward ([models.py:L38](https://github.com/neptune-ml/data-science-bowl-2018/blob/master/models.py#L38)):
 
 ```python
 loss_function = [('mask',             segmentation_loss, 0.3),
