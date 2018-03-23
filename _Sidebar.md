@@ -11,4 +11,4 @@
 - Solution 2: [Multi-output U-Net](Multioutput-UNet)
 - Solution 3: [Improved Multi-output U-Net](Improved-Multioutput-UNet)
 - Solution 4: [U-Net with weighted loss and morphological postprocessing](UNet-with-weighted-loss-and-morphological-postprocessing)
-- Solution 5: [U-Net specialists, faster processing and weighed loss function](UNet-specialists,-faster-processing,-weighed-loss-function)
+- Solution 5: [U-Net specialists, faster processing, weighted loss function and improved validation](UNet-specialists,-faster-processing,-weighed-loss-function,-improved-validation)
