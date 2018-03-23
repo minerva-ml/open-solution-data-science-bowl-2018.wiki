@@ -6,6 +6,9 @@
 
 ### Weighted loss function
 
+### Improved validation
+fixed seed
+
 # Run default experiment
 Run command:
 ```bash
