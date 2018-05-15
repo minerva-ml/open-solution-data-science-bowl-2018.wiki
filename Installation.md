@@ -35,7 +35,7 @@ DSB open solution uses [PyTorch](http://pytorch.org), which comes with GPU accel
 ### Install open solution requirements
 While your environment is activated (check [Setup virtualenv](#virtualenv) section), install remaining requirements:
 ```bash
-$ cd path/to/open_solution/code
+$ cd data-science-bowl-2018
 $ pip3 install -r requirements.txt
 ```
 
