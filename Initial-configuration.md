@@ -1,6 +1,6 @@
 As an open solution user you can run experiments in two ways:
 1. `neptune run` command to compute on your local infrastructure and use Neptune for real time experiments monitoring.
-2. `neptune send` command to compute in the cloud. Here you do not have to worry about your local setup, since your experiments will be computed on Google Cloud Platform. As a new Neptune user you receive $100 for GPU.
+2. `neptune send` command to compute in the cloud. Here you do not have to worry about your local setup, since your experiments will be computed on Google Cloud Platform. As a new Neptune user you receive $5 for GPU.
 
 Let's take a first look at the configuration file `neptune.yaml` (L23):
 ```python
